@@ -1,0 +1,31 @@
+{
+  "name": "streamable-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An Effect-native, stream-driven UI runtime for TypeScript.",
+  "type": "module",
+  "sideEffects": false,
+  "packageManager": "yarn@4.17.1",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "tsc -p packages/core/tsconfig.build.json && tsc -p packages/dom/tsconfig.build.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev": "vite --config vite.config.ts",
+    "build:example": "vite build --config vite.config.ts",
+    "verify": "yarn check && yarn test && yarn build && yarn build:example"
+  },
+  "devDependencies": {
+    "@types/node": "26",
+    "effect": "^4.0.0-beta.99",
+    "happy-dom": "^20.10.6",
+    "prettier": "3",
+    "tsx": "4",
+    "typescript": "^7.0.2",
+    "vite": "^8.1.5",
+    "vitest": "^4.1.10"
+  }
+}

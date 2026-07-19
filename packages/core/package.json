@@ -1,0 +1,19 @@
+{
+  "name": "@streamable/core",
+  "version": "0.1.0",
+  "description": "Renderer-independent state, update, and component contracts for Streamable.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "peerDependencies": {
+    "effect": "^4.0.0-beta.99"
+  }
+}
